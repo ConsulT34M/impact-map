@@ -1,0 +1,28 @@
+# 환경
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+
+# 개인 키 — 절대 커밋 금지 (README 'OC 키 설정' 참고)
+lawwatch.local.json
+
+# 실행 시 생성되는 산출물
+reports/
+exports/
+uploads/
+_dist/
+data/graph.json
+data/conflicts.json
+data/unresolved.json
+data/laws_in_use.json
+data/dup_candidates.json
+data/raw_cells.json
+
+# 개인 사용 기록 (PC마다 다름)
+data/audit.log
+data/stars.json
+data/lawwatch_state.json
+data/evidence_registry.json
+data/source_overrides.prev.json

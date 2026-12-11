@@ -1,0 +1,85 @@
+{
+  "sources": [
+    {
+      "id": "v21_yerin",
+      "label": "v21.1 담당 9항목 (송예린)",
+      "workbook": "sources/Tem_수탁사 점검 체크리스트_v21.1_송예린.xlsx",
+      "sheet": "02.금융권 수탁사 점검 체크리스트",
+      "rows": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        73,
+        74,
+        75,
+        76
+      ],
+      "enabled": true
+    },
+    {
+      "id": "src_1211110452",
+      "label": "★ 가상자산 수탁사 점검 체크리스트_기술_관리_최종본.xlsx",
+      "workbook": "sources/가상자산 수탁사 점검 체크리스트_기술_관리_최종본.xlsx",
+      "enabled": true
+    },
+    {
+      "id": "web_pw",
+      "label": "웹 점검 체크리스트 (PW, 금취분평·주통기·OWASP)",
+      "workbook": "sources/가상자산 수탁사 웹 점검 체크리스트 초안.xlsx",
+      "sheet": "02_웹 점검 체크리스트",
+      "enabled": true,
+      "area_override": "웹 영역"
+    }
+  ],
+  "sheet": "02.금융권 수탁사 점검 체크리스트",
+  "columns": {
+    "code": "C",
+    "area": "D",
+    "item": "G",
+    "detail": "H",
+    "evidence": "K",
+    "criteria": "L"
+  },
+  "law_columns": {
+    "N": {
+      "law": "개인정보보호법",
+      "kind": "법률",
+      "efYd": "2026-09-11"
+    },
+    "O": {
+      "law": "개인정보보호법 시행령",
+      "kind": "시행령",
+      "efYd": "2026-11-10"
+    },
+    "P": {
+      "law": "안전성확보조치기준",
+      "kind": "고시",
+      "efYd": "2026-07-01"
+    },
+    "R": {
+      "law": "표준개인정보보호지침",
+      "kind": "고시",
+      "efYd": "2025-04-11"
+    },
+    "S": {
+      "law": "신용정보법",
+      "kind": "법률",
+      "efYd": "2026-09-11"
+    },
+    "T": {
+      "law": "신용정보법 시행령",
+      "kind": "시행령",
+      "efYd": "2026-09-11"
+    },
+    "U": {
+      "law": "신용정보업감독규정",
+      "kind": "고시",
+      "efYd": "2026-10-23"
+    }
+  },
+  "penalty_column": "AD",
+  "notes": "sources[] 순서 = 우선순위(충돌 시 앞이 이김, data/source_overrides.json으로 코드별 뒤집기). 소스별 sheet·rows 생략 시 코드 패턴 자동 탐지. Q열(기술적·관리적 보호조치 기준)은 2023-9-22 폐지 고시라 그래프에서 제외. 열 배치가 다른 파일은 소스에 columns/law_columns를 따로 두는 확장 필요(현재는 전역 공통).",
+  "auto_fetch_laws": true
+}
